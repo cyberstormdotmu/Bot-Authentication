@@ -11,9 +11,10 @@ authors = [
     { name="Antonin Vlcek", email="tony@vlcek.dev" },
 ]
 dependencies = [
-    "cryptography>=45.0.0",
-    "http-message-signatures>=0.7.0",
-    "requests>=2.25.0",
+    "cryptography>=48.0.0",
+    "http-message-signatures>=3.1.0",
+    "http-sf>=1.4.0",
+    "requests>=2.32.5",
 ]
 [project.urls]
 homepage = "https://github.com/cyberstormdotmu/Bot-Authentication"
@@ -38,6 +39,7 @@ line-length = 88
 
 [dependency-groups]
 dev = [
-    "black>=25.1.0",
-    "ruff>=0.12.4",
+    "black>=26.0.0",
+    "pytest>=8.0.0",
+    "ruff>=0.15.0",
 ]
